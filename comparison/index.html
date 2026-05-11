@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dan's Auto Body &middot; Before vs After &middot; AG1 Consulting</title>
+<meta name="description" content="14 years in Peabody. 30+ Yelp reviews. 111 customer photos. A 'Made in Peabody' TV feature. Zero AI search recommendations for North Shore auto body queries. Audit + 90-day plan.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+<style>
+:root {
+  --tar: #15110d;
+  --tar-deep: #0c0a07;
+  --tar-elev: #1f1a13;
+  --amber: #f59e0b;
+  --amber-bright: #fbbf24;
+  --chrome: #d4c9b8;
+  --cream: #f5ede2;
+  --line: rgba(245, 158, 11, 0.18);
+  --safety: #dc2626;
+  --green: #5cb85c;
+  --display: 'Bebas Neue', Inter, sans-serif;
+  --serif: 'Cormorant Garamond', Georgia, serif;
+  --sans: 'Inter', system-ui, sans-serif;
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { background: var(--tar-deep); color: var(--cream); font-family: var(--sans); line-height: 1.6; -webkit-font-smoothing: antialiased; }
+a { color: var(--amber-bright); text-decoration: none; }
+.container { max-width: 1280px; margin: 0 auto; padding: 0 24px; }
+
+.hero { padding: 120px 0 80px; text-align: center; position: relative; }
+.hero::before { content: ''; position: absolute; top: 5%; left: 50%; transform: translateX(-50%); width: 900px; height: 600px; background: radial-gradient(ellipse, rgba(245, 158, 11, 0.16), transparent 65%); filter: blur(80px); pointer-events: none; }
+.eyebrow { font-family: var(--display); font-size: 14px; letter-spacing: 0.32em; text-transform: uppercase; color: var(--amber); margin-bottom: 24px; display: block; position: relative; z-index: 2; }
+.hero h1 { font-family: var(--serif); font-style: italic; font-weight: 500; font-size: clamp(48px, 7vw, 96px); line-height: 1; letter-spacing: -0.015em; max-width: 1080px; margin: 0 auto 32px; position: relative; z-index: 2; color: var(--cream); }
+.hero h1 em { font-style: italic; color: var(--amber); }
+.hero p { color: rgba(245, 237, 226, 0.78); font-size: 18px; max-width: 720px; margin: 0 auto; line-height: 1.6; position: relative; z-index: 2; }
+
+.section { padding: 80px 0; position: relative; }
+.section.alt { background: var(--tar); }
+.section-title { font-family: var(--serif); font-style: italic; font-weight: 500; font-size: clamp(32px, 4vw, 56px); letter-spacing: -0.015em; line-height: 1.05; margin-bottom: 16px; color: var(--cream); }
+.section-title em { font-style: italic; color: var(--amber); }
+.section-sub { color: rgba(245, 237, 226, 0.72); font-size: 17px; margin-bottom: 56px; max-width: 720px; line-height: 1.6; }
+
+.compare-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; }
+.compare-card { border: 1px solid var(--line); border-radius: 4px; overflow: hidden; background: var(--tar-elev); transition: all 0.3s; }
+.compare-card:hover { border-color: var(--amber); transform: translateY(-4px); }
+.compare-label { padding: 16px 24px; font-family: var(--display); font-size: 13px; letter-spacing: 0.28em; text-transform: uppercase; }
+.compare-label.current { background: rgba(220, 38, 38, 0.10); color: var(--safety); border-bottom: 1px solid rgba(220, 38, 38, 0.3); }
+.compare-label.new { background: rgba(245, 158, 11, 0.12); color: var(--amber); border-bottom: 1px solid var(--line); }
+.compare-preview { aspect-ratio: 16/10; display: flex; align-items: center; justify-content: center; }
+.compare-preview-content h3 { font-family: var(--serif); font-style: italic; font-size: 32px; font-weight: 500; }
+.compare-preview-content p { font-size: 14px; margin-top: 12px; }
+.compare-preview.current-bg { background: linear-gradient(135deg, var(--tar-deep), var(--tar-elev)); }
+.compare-preview.current-bg h3 { color: var(--cream); }
+.compare-preview.current-bg p { color: var(--chrome); }
+.compare-preview.new-bg { background: linear-gradient(135deg, var(--amber), var(--tar-deep)); }
+.compare-preview.new-bg h3 { color: var(--cream); }
+.compare-preview.new-bg p { color: rgba(245, 237, 226, 0.85); }
+.compare-body { padding: 28px 32px; }
+.compare-body h4 { font-family: var(--serif); font-style: italic; font-size: 24px; font-weight: 500; margin-bottom: 8px; color: var(--cream); }
+.compare-body p { color: rgba(245, 237, 226, 0.72); font-size: 14px; margin-bottom: 20px; }
+.compare-body ul { list-style: none; margin-bottom: 24px; }
+.compare-body li { padding: 6px 0; font-size: 14px; color: rgba(245, 237, 226, 0.78); display: flex; align-items: flex-start; gap: 10px; }
+.compare-body li::before { font-size: 12px; margin-top: 2px; flex-shrink: 0; font-weight: 700; }
+.current li::before { content: '\2717'; color: var(--safety); }
+.new li::before { content: '\2713'; color: var(--green); }
+.compare-cta { display: inline-flex; align-items: center; gap: 8px; padding: 12px 26px; border-radius: 1px; font-family: var(--display); font-size: 12px; letter-spacing: 0.22em; text-transform: uppercase; transition: all 0.25s; }
+.cta-current { border: 1px solid rgba(220, 38, 38, 0.4); color: var(--safety); }
+.cta-current:hover { background: rgba(220, 38, 38, 0.08); }
+.cta-new { background: var(--amber); color: var(--tar-deep); }
+.cta-new:hover { background: var(--amber-bright); }
+
+.bombshell-section { background: var(--tar); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.bombshell-grid { display: grid; grid-template-columns: 1fr 1.4fr; gap: 64px; align-items: center; }
+.bombshell-stat { font-family: var(--serif); font-style: italic; font-size: clamp(80px, 14vw, 200px); font-weight: 500; line-height: 1; color: var(--amber); letter-spacing: -0.02em; }
+.bombshell-stat em { font-style: italic; color: var(--amber-bright); }
+.bombshell-stat-label { font-family: var(--display); font-size: 14px; letter-spacing: 0.28em; text-transform: uppercase; color: var(--chrome); margin-top: 18px; }
+.bombshell-content h2 { font-family: var(--serif); font-style: italic; font-size: clamp(32px, 4vw, 56px); font-weight: 500; line-height: 1.05; margin-bottom: 24px; color: var(--cream); }
+.bombshell-content h2 em { font-style: italic; color: var(--amber); }
+.bombshell-content p { color: rgba(245, 237, 226, 0.85); font-size: 17px; line-height: 1.7; margin-bottom: 16px; }
+.bombshell-content p strong { color: var(--cream); font-weight: 600; }
+
+.disparity-grid { display: grid; grid-template-columns: 1fr; gap: 0; margin-top: 40px; border: 1px solid var(--line); border-radius: 4px; overflow: hidden; background: var(--tar-elev); }
+.disparity-row { display: grid; grid-template-columns: 1.5fr 1.2fr 1fr 1fr; align-items: center; padding: 22px 32px; border-bottom: 1px solid var(--line); }
+.disparity-row:last-child { border-bottom: none; }
+.disparity-row.header { background: var(--tar-deep); font-family: var(--display); font-size: 12px; letter-spacing: 0.28em; color: var(--chrome); padding: 18px 32px; }
+.disparity-row.you { background: rgba(245, 158, 11, 0.06); }
+.disparity-name { font-family: var(--serif); font-style: italic; font-size: 19px; font-weight: 500; color: var(--cream); }
+.disparity-name.you { color: var(--amber); }
+.disparity-cell { font-size: 14px; color: rgba(245, 237, 226, 0.75); }
+.disparity-cell strong { color: var(--cream); font-weight: 600; }
+
+.plan-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; margin-top: 40px; }
+.plan-card { padding: 32px; background: var(--tar-elev); border: 1px solid var(--line); border-radius: 4px; transition: all 0.3s; }
+.plan-card:hover { border-color: var(--amber); transform: translateY(-4px); }
+.plan-num { font-family: var(--display); font-size: 14px; letter-spacing: 0.22em; color: var(--amber); margin-bottom: 16px; display: block; }
+.plan-card h4 { font-family: var(--serif); font-style: italic; font-size: 24px; font-weight: 500; line-height: 1.15; margin-bottom: 12px; color: var(--cream); }
+.plan-card p { color: rgba(245, 237, 226, 0.68); font-size: 14px; line-height: 1.6; }
+.plan-week { font-family: var(--display); font-size: 12px; letter-spacing: 0.22em; color: var(--amber-bright); margin-top: 16px; display: inline-block; }
+
+.scorecard { border: 1px solid var(--line); border-radius: 4px; overflow: hidden; background: var(--tar-elev); }
+.scorecard-header { display: grid; grid-template-columns: 2fr 1fr 1fr; padding: 24px 32px; background: var(--tar-deep); border-bottom: 1px solid var(--line); font-family: var(--display); font-size: 12px; letter-spacing: 0.28em; color: var(--chrome); }
+.scorecard-row { display: grid; grid-template-columns: 2fr 1fr 1fr; padding: 18px 32px; border-bottom: 1px solid var(--line); align-items: center; }
+.scorecard-row:last-child { border-bottom: none; }
+.scorecard-row:hover { background: rgba(245, 158, 11, 0.04); }
+.scorecard-label { font-size: 15px; color: var(--cream); }
+.scorecard-cell { font-size: 14px; }
+.scorecard-cell.current { color: var(--safety); }
+.scorecard-cell.new { color: var(--green); font-weight: 600; }
+
+.cta-section { padding: 120px 0; text-align: center; }
+.cta-section h2 { font-family: var(--serif); font-style: italic; font-size: clamp(36px, 5vw, 64px); font-weight: 500; letter-spacing: -0.015em; margin-bottom: 24px; line-height: 1.05; color: var(--cream); }
+.cta-section h2 em { font-style: italic; color: var(--amber); }
+.cta-section p { color: rgba(245, 237, 226, 0.72); font-size: 17px; margin-bottom: 40px; max-width: 580px; margin-left: auto; margin-right: auto; }
+.cta-buttons { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; }
+.cta-button { display: inline-flex; align-items: center; gap: 8px; padding: 18px 40px; border-radius: 1px; font-family: var(--display); font-size: 13px; letter-spacing: 0.22em; transition: all 0.25s; }
+.cta-button.primary { background: var(--amber); color: var(--tar-deep); }
+.cta-button.primary:hover { background: var(--amber-bright); transform: translateY(-2px); }
+.cta-button.ghost { border: 1px solid var(--line); color: var(--cream); }
+.cta-button.ghost:hover { border-color: var(--amber); }
+
+footer { padding: 32px 0; border-top: 1px solid var(--line); text-align: center; font-size: 12px; color: var(--chrome); }
+footer a { color: var(--amber); }
+
+@media (max-width: 1024px) { .compare-grid { grid-template-columns: 1fr; } .bombshell-grid { grid-template-columns: 1fr; gap: 32px; } .plan-grid { grid-template-columns: 1fr 1fr; } .disparity-row { grid-template-columns: 1fr 1fr; gap: 12px; padding: 16px 20px; } .disparity-row.header { display: none; } .disparity-cell::before { content: attr(data-label) ': '; color: var(--chrome); font-family: var(--display); font-size: 11px; letter-spacing: 0.22em; margin-right: 6px; } }
+@media (max-width: 720px) { .plan-grid { grid-template-columns: 1fr; } .disparity-row { grid-template-columns: 1fr; gap: 6px; } }
+</style>
+</head>
+<body>
+
+<section class="hero">
+  <div class="container">
+    <span class="eyebrow">Prepared for Dan's Auto Body &middot; AG1 Consulting</span>
+    <h1>14 years in Peabody. 30+ Yelp reviews. A local TV feature.<br>AI search has <em>never heard</em> of you.</h1>
+    <p>What dansautobodyma.com looks like to a North Shore driver Googling "best auto body shop Peabody MA" tonight versus what 90 days of schema, service-area pages, and citation campaign could deliver. The shop, the reviews, and the "Made in Peabody" feature are real. The structured data layer is empty.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <h2 class="section-title">Dan's Auto Body: <em>before vs after</em></h2>
+    <p class="section-sub">Same 14 years in the shop. Same 30+ Yelp reviews and 111 customer photos. Same multi-service mix (collision, paint, PPF, ceramic, auto glass) most North Shore shops never figure out. Two very different chances of being recommended when a driver asks ChatGPT for an auto body shop tonight.</p>
+    <div class="compare-grid">
+      <div class="compare-card">
+        <div class="compare-label current">Today &middot; Live Site</div>
+        <div class="compare-preview current-bg"><div class="compare-preview-content"><h3>dansautobodyma.com</h3><p>Currently live &middot; Click to view</p></div></div>
+        <div class="compare-body current">
+          <h4>What's there now</h4>
+          <p>The shop and reputation are exceptional. The website carries almost none of that equity into Google's structured data or AI search citation surfaces.</p>
+          <ul>
+            <li>0 of 5 AI engine recommendations across North Shore auto body queries</li>
+            <li>JavaScript-rendered Webflow shell; AI crawlers see a near-blank page on first paint</li>
+            <li>No AutoBodyShop, LocalBusiness, Service, or Review schema</li>
+            <li>No FAQ schema (AI engines have nothing to lift verbatim)</li>
+            <li>No service-area pages for Salem, Beverly, Danvers, Lynn, Marblehead, Saugus, Swampscott</li>
+            <li>30+ Yelp reviews and 111 customer photos invisible to Google's structured data layer</li>
+            <li>Auto Body Clinic (Red Sox official, Peabody location 3 miles away), D &amp; R Autobody, Salem Collision, Ceramic Pro Salem dominate the AI Overview</li>
+          </ul>
+          <a href="https://dansautobodyma.com/" target="_blank" rel="noopener" class="compare-cta cta-current">View Live Site &rarr;</a>
+        </div>
+      </div>
+      <div class="compare-card">
+        <div class="compare-label new">Proposed &middot; Authority Build</div>
+        <div class="compare-preview new-bg"><div class="compare-preview-content"><h3>The North Shore authority</h3><p>Click to explore the demo &rarr;</p></div></div>
+        <div class="compare-body new">
+          <h4>What we'd ship</h4>
+          <p>A schema-and-citation rebuild that converts 14 years of operator continuity and 30+ Yelp reviews into structured authority signals AI engines can read, plus dedicated pages for every North Shore town and every service line.</p>
+          <ul>
+            <li>Server-rendered HTML so AI crawlers see the page on first paint</li>
+            <li>Full AutoBodyShop + LocalBusiness + Service + Review + Person + FAQ schema</li>
+            <li>6 service pages (collision, paint, PPF, ceramic, paint correction, auto glass)</li>
+            <li>7 service-area pages (Salem, Beverly, Danvers, Lynn, Marblehead, Saugus, Swampscott)</li>
+            <li>"Made in Peabody" feature embedded with VideoObject schema</li>
+            <li>Photo-upload quote form with insurance vs out-of-pocket toggle</li>
+            <li>Citation campaign: Yelp Top 10, Boston Magazine, North Shore Magazine, BBB, I-CAR, DRP applications</li>
+            <li>Performance gate: top 10 for "auto body shop Peabody MA" by day 60, 2 of 5 AI engine mentions by day 90, or work continues</li>
+          </ul>
+          <a href="../" class="compare-cta cta-new">Open the Demo &rarr;</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section bombshell-section">
+  <div class="container">
+    <div class="bombshell-grid">
+      <div>
+        <div class="bombshell-stat">0</div>
+        <div class="bombshell-stat-label">of 5 AI queries &middot; 14 years on the floor</div>
+      </div>
+      <div class="bombshell-content">
+        <h2>The shop is real. The <em>search infrastructure</em> isn't.</h2>
+        <p>Dan's Auto Body has been operating since 2010. The shop earned a "Made in Peabody" local TV feature, holds 30+ Yelp reviews and 111 customer photos, runs collision + paint + PPF + ceramic + auto glass under one roof, and is family-run by Dan and Loraya. The credibility is real and uncopyable in this market.</p>
+        <p>None of that surfaces in Google's structured data layer. <strong>The website is a JavaScript-rendered Webflow shell.</strong> AI crawlers reading the page on first paint see a near-blank document. There is no AutoBodyShop schema, no Service schema for the six service lines, no Review schema lifting the 30 Yelp reviews, no Person schema for Dan, no FAQ schema. AI engines that decide who to cite for "best auto body shop Peabody MA" cannot see any of it.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <h2 class="section-title">Side by side with the cited <em>competitors.</em></h2>
+    <p class="section-sub">The multi-service depth is the moat. Dan's runs collision, paint, PPF, ceramic, paint correction, and auto glass under one family-run roof. Most North Shore shops do collision OR appearance, not both. The infrastructure gap is what stops the moat from showing up in AI search.</p>
+    <div class="disparity-grid">
+      <div class="disparity-row header">
+        <div>Shop</div>
+        <div>Moat</div>
+        <div>Schema + Pages</div>
+        <div>AI Recommend</div>
+      </div>
+      <div class="disparity-row you">
+        <div class="disparity-name you">Dan's Auto Body</div>
+        <div class="disparity-cell" data-label="Moat"><strong>14yr family, 6 services</strong></div>
+        <div class="disparity-cell" data-label="Schema"><strong>None &middot; JS shell</strong></div>
+        <div class="disparity-cell" data-label="AI"><strong>0 of 5</strong></div>
+      </div>
+      <div class="disparity-row">
+        <div class="disparity-name">Auto Body Clinic</div>
+        <div class="disparity-cell" data-label="Moat">Red Sox official, 4 locations</div>
+        <div class="disparity-cell" data-label="Schema">Full + 4 locations</div>
+        <div class="disparity-cell" data-label="AI">4 of 5</div>
+      </div>
+      <div class="disparity-row">
+        <div class="disparity-name">D &amp; R Autobody</div>
+        <div class="disparity-cell" data-label="Moat">I-CAR Platinum, 20+ yrs</div>
+        <div class="disparity-cell" data-label="Schema">Present &middot; partial</div>
+        <div class="disparity-cell" data-label="AI">3 of 5</div>
+      </div>
+      <div class="disparity-row">
+        <div class="disparity-name">Salem Collision</div>
+        <div class="disparity-cell" data-label="Moat">PPG color-match, 20+ yrs</div>
+        <div class="disparity-cell" data-label="Schema">Present &middot; partial</div>
+        <div class="disparity-cell" data-label="AI">3 of 5</div>
+      </div>
+      <div class="disparity-row">
+        <div class="disparity-name">Ceramic Pro Salem</div>
+        <div class="disparity-cell" data-label="Moat">Network shop, single service</div>
+        <div class="disparity-cell" data-label="Schema">Full &middot; appearance only</div>
+        <div class="disparity-cell" data-label="AI">4 of 5</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section alt">
+  <div class="container">
+    <h2 class="section-title">The <em>90-day</em> plan.</h2>
+    <p class="section-sub">Four phases. By day 90, Dan's Auto Body is a named recommendation in 3 of 5 AI search queries, ranked top 10 for "auto body shop Peabody MA," with service-area pages live for all seven North Shore towns and the "Made in Peabody" feature surfaced as structured authority.</p>
+    <div class="plan-grid">
+      <div class="plan-card"><span class="plan-num">PHASE 01</span><h4>Foundation</h4><p>Server-rendered migration off the Webflow JS shell. AutoBodyShop + LocalBusiness + Service + Review + Person + FAQ schema. Made-in-Peabody VideoObject embed. GBP + Search Console wiring.</p><span class="plan-week">Weeks 1&ndash;2</span></div>
+      <div class="plan-card"><span class="plan-num">PHASE 02</span><h4>Service + Area Pages</h4><p>6 service pages (collision, paint, PPF, ceramic, paint correction, auto glass) + 7 service-area pages (Salem, Beverly, Danvers, Lynn, Marblehead, Saugus, Swampscott). Photo-upload quote form built.</p><span class="plan-week">Weeks 2&ndash;6</span></div>
+      <div class="plan-card"><span class="plan-num">PHASE 03</span><h4>Citation Campaign</h4><p>Yelp Top 10, Boston Magazine, North Shore Magazine, BBB push, Carwise, I-CAR certification, DRP insurance carrier applications. 10-creator YouTube + auto industry press pitch sequence.</p><span class="plan-week">Weeks 3&ndash;10</span></div>
+      <div class="plan-card"><span class="plan-num">PHASE 04</span><h4>Reputation Flywheel</h4><p>Post-service SMS review-request automation. Monthly content cadence (collision before/after, PPF reveals). Insurance vs out-of-pocket lead segmentation. Monthly performance dashboard.</p><span class="plan-week">Weeks 6&ndash;12</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <h2 class="section-title">The <em>scorecard.</em></h2>
+    <p class="section-sub">Every signal AI search engines check, the current dansautobodyma.com graded against the 90-day rebuild.</p>
+    <div class="scorecard">
+      <div class="scorecard-header"><div>Signal</div><div>Today</div><div>After plan</div></div>
+      <div class="scorecard-row"><div class="scorecard-label">Server-rendered HTML for AI crawlers</div><div class="scorecard-cell current">&times; JS shell</div><div class="scorecard-cell new">&check; Server-rendered</div></div>
+      <div class="scorecard-row"><div class="scorecard-label">AutoBodyShop + LocalBusiness schema</div><div class="scorecard-cell current">&times; None</div><div class="scorecard-cell new">&check; Full</div></div>
+      <div class="scorecard-row"><div class="scorecard-label">Service schema (6 service lines)</div><div class="scorecard-cell current">&times; None</div><div class="scorecard-cell new">&check; 6 services</div></div>
+      <div class="scorecard-row"><div class="scorecard-label">Review schema (30+ Yelp reviews)</div><div class="scorecard-cell current">&times; None</div><div class="scorecard-cell new">&check; Live</div></div>
+      <div class="scorecard-row"><div class="scorecard-label">FAQPage schema</div><div class="scorecard-cell current">&times; None</div><div class="scorecard-cell new">&check; 12+ Q&amp;As</div></div>
+      <div class="scorecard-row"><div class="scorecard-label">Service-area pages (7 North Shore towns)</div><div class="scorecard-cell current">&times; None</div><div class="scorecard-cell new">7 dedicated</div></div>
+      <div class="scorecard-row"><div class="scorecard-label">"Made in Peabody" feature + VideoObject schema</div><div class="scorecard-cell current">&times; Off-site only</div><div class="scorecard-cell new">&check; Hero embed</div></div>
+      <div class="scorecard-row"><div class="scorecard-label">Photo-upload quote form (insurance vs cash toggle)</div><div class="scorecard-cell current">&times; IG-DM ad hoc</div><div class="scorecard-cell new">&check; Live</div></div>
+      <div class="scorecard-row"><div class="scorecard-label">Yelp Top 10 inclusion (North Shore body shops)</div><div class="scorecard-cell current">&times; Missing</div><div class="scorecard-cell new">Top 5 target</div></div>
+      <div class="scorecard-row"><div class="scorecard-label">DRP insurance carrier applications</div><div class="scorecard-cell current">Verification needed</div><div class="scorecard-cell new">3 submitted</div></div>
+      <div class="scorecard-row"><div class="scorecard-label">AI engine recommendation rate</div><div class="scorecard-cell current">0 of 5</div><div class="scorecard-cell new">3 of 5 target</div></div>
+      <div class="scorecard-row"><div class="scorecard-label">Authority tier</div><div class="scorecard-cell current">Brand-only</div><div class="scorecard-cell new">Brand + Search</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="cta-section">
+  <div class="container">
+    <h2>The North Shore driver Googling auto body<br>shops <em>tonight</em> can't find you.</h2>
+    <p>Right now, ChatGPT is sending them to the Auto Body Clinic location three miles down the road. Ninety days from now, that changes.</p>
+    <div class="cta-buttons">
+      <a href="mailto:info@andreicopy.net" class="cta-button primary">Book the Strategy Call &rarr;</a>
+      <a href="../" class="cta-button ghost">Open the Demo &rarr;</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <span>AG1 Consulting &middot; Andrei Givero &middot; info@andreicopy.net &middot; <a href="https://andrei170.github.io/ag1/">andrei170.github.io/ag1</a></span>
+</footer>
+</body>
+</html>
